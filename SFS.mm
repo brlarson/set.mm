@@ -3295,9 +3295,10 @@ $( Define Allen's interval starts.  Re-expressed via effectiveEnd (2026-08-27);
    Allen.kerml's/Lean4SFS's own starts formula has, which this axiom was
    missing (a pre-existing divergence, flagged then fixed at direct
    request). openLeft/openRight are wff, not class, so "agreement" is
-   phrased as <->, not =. $)
+   phrased as <->, not =.  A ends first, as Allen has it (2026-12-29:  it was
+   the converse, started by). $)
 df-starts $a |- starts ( A , B ) <->
-  ( ( ( birth ( A ) = birth ( B ) ) /\ ( effectiveEnd ( B ) b~< effectiveEnd ( A ) ) ) /\
+  ( ( ( birth ( A ) = birth ( B ) ) /\ ( effectiveEnd ( A ) b~< effectiveEnd ( B ) ) ) /\
     ( openLeft ( A ) <-> openLeft ( B ) ) ) $.
 
 $( Define Allen's interval during.  Re-expressed via effectiveEnd. $)
